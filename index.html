@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>民宿つばめや｜平戸の漁師の宿</title>
+<meta name="description" content="長崎県平戸市津吉町の民宿つばめやは、地元の漁師が営む宿です。朝水揚げした新鮮な海鮮料理が自慢。客室は3室、定員12名で、家族やグループでも泊まれます。宿泊料金は8,000円〜。ご予約・お問い合わせは電話080-1709-8930へ。">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" content="#12303D">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="民宿つばめや">
+<meta property="og:title" content="民宿つばめや｜平戸の漁師の宿">
+<meta property="og:description" content="平戸の朝が揚がる、漁師の宿。朝水揚げした新鮮な海鮮料理が自慢の、3室・定員12名の民宿です。ご予約は電話で。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1776041260995-90dee9ca080d?q=80&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='4' fill='%2312303D'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='%23EEF3F3' font-family='serif'%3Eつ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kaisei+Decol:wght@500;700&amp;family=Noto+Sans+JP:wght@400;700&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "民宿つばめや",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "JP",
+    "addressRegion": "長崎県",
+    "addressLocality": "平戸市",
+    "streetAddress": "津吉町1105-1"
+  },
+  "telephone": "080-1709-8930"
+}
+</script>
+<style>
+/* ---------- 設計値 ---------- */
+:root {
+  --sea: #12303D;          /* 基調色：朝の入り江の深い青 */
+  --sea-deep: #0C232D;
+  --sea-soft: #46616C;
+  --sea-line: #C3D0D3;
+  --mist: #EEF3F3;         /* 淡色：海霧の白 */
+  --mist-dim: #B9CACF;
+  --float: #AD4229;        /* アクセント：漁の浮きの赤。電話ボタン専用 */
+  --float-dark: #923520;
+
+  --font-head: "Kaisei Decol", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --font-body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+
+  --fs-xl: 45px;
+  --fs-l: 32px;
+  --fs-h: 26px;
+  --fs-s: 20px;
+  --fs-body: 16px;
+  --fs-note: 12px;
+
+  --pad: 20px;
+  --section: 96px;
+  --max: 1100px;
+  --radius: 2px;
+  --bar: 56px;
+  --tone: saturate(.82) contrast(1.05);
+}
+@media (min-width: 768px) {
+  :root { --fs-xl: 56px; --fs-l: 40px; --fs-h: 32px; --fs-s: 24px; --pad: 40px; --section: 120px; }
+}
+
+/* ---------- 基本 ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--sea-deep); color: var(--sea);
+  font: 400 var(--fs-body)/1.8 var(--font-body);
+  padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom));
+}
+main { background: var(--mist); }
+h1, h2, h3, p, dl, dd, figure { margin: 0; }
+p { word-break: auto-phrase; text-wrap: pretty; }
+h1, h2, h3 { font-family: var(--font-head); line-height: 1.4; letter-spacing: .08em; }
+img { display: block; width: 100%; height: auto; object-fit: cover; filter: var(--tone); background: var(--sea-soft); }
+a { color: inherit; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.phrase { display: inline-block; }
+.container { width: 100%; max-width: calc(var(--max) + var(--pad) * 2); margin-inline: auto; padding-inline: var(--pad); }
+.section { padding-block: var(--section); }
+.section-dark { background: var(--sea); color: var(--mist); }
+.section-label { font-size: var(--fs-note); letter-spacing: .16em; color: var(--sea-soft); margin-bottom: 16px; }
+.section-dark .section-label { color: var(--mist-dim); }
+.section-title { font-size: var(--fs-l); font-weight: 700; }
+.section-head { margin-bottom: 64px; }
+.tel-link { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 6px; text-decoration-thickness: 1px; white-space: nowrap; }
+
+/* ---------- 電話ボタン ---------- */
+.call-button {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 100%; min-height: 72px; padding: 8px 24px;
+  background: var(--float); color: #fff; border-radius: var(--radius);
+  text-decoration: none; font-weight: 700; line-height: 1.5; letter-spacing: .06em;
+  transition: background-color .2s;
+}
+.call-button:hover { background: var(--float-dark); }
+.call-button:focus-visible { outline-color: #fff; }
+.call-number { font-weight: 400; letter-spacing: .1em; }
+@media (min-width: 768px) { .call-button { width: 360px; } }
+
+/* ---------- ファーストビュー ---------- */
+.cover { position: relative; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; overflow: hidden; background: var(--sea); color: #fff; }
+.cover-photo { position: absolute; inset: 0; }
+.cover-photo img { width: 100%; height: 100%; object-position: 0 50%; transform-origin: 30% 70%; animation: drift 20s ease-out both; }
+.cover-photo::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(to top, rgba(12,35,45,.92) 0%, rgba(12,35,45,.66) 28%, rgba(12,35,45,0) 52%),
+    linear-gradient(to left, rgba(12,35,45,.66) 0%, rgba(12,35,45,.42) 34%, rgba(12,35,45,0) 62%),
+    linear-gradient(to bottom, rgba(12,35,45,.6) 0%, rgba(12,35,45,0) 22%);
+}
+@keyframes drift { from { transform: scale(1); } to { transform: scale(1.08); } }
+.site-header { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; padding: max(8px, env(safe-area-inset-top)) var(--pad) 0; }
+.site-logo { font: 700 18px/1.4 var(--font-head); letter-spacing: .12em; }
+.header-call { display: inline-flex; align-items: center; min-height: 48px; padding-inline: 8px; margin-right: -8px; font-size: 14px; letter-spacing: .08em; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+.cover-body { position: relative; z-index: 1; flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; padding: 8px var(--pad) 24px; }
+.cover-catch {
+  align-self: flex-end; writing-mode: vertical-rl; white-space: nowrap;
+  font: 500 min(var(--fs-xl), 5.5vh)/1.5 var(--font-head); font-size: min(var(--fs-xl), 5.5svh);
+  letter-spacing: .08em; text-shadow: 0 0 24px rgba(12,35,45,.5);
+}
+.cover-catch span { display: block; }
+.cover-catch span + span { padding-top: 2.5em; }
+.cover-name { font-size: 44px; font-weight: 700; line-height: 1.2; letter-spacing: .1em; margin-right: -.1em; white-space: nowrap; }
+.cover-sub { margin: 8px 0 16px; }
+@media (max-width: 359px) { .cover-name { font-size: 40px; } }
+@media (min-width: 768px) {
+  .site-header { padding: 16px 40px 0; }
+  .cover-body { flex-direction: row-reverse; align-items: stretch; width: 100%; padding: 24px 40px 64px; }
+  .cover-catch { align-self: flex-start; font-size: min(var(--fs-xl), 7svh); }
+  .cover-text { align-self: flex-end; }
+  .cover-name { font-size: 56px; letter-spacing: .16em; }
+  .cover-sub { margin: 16px 0 24px; }
+}
+@media (min-width: 1280px) { .site-header, .cover-body { padding-inline: 64px; } }
+
+/* ---------- 選ばれる理由 ---------- */
+.reason { display: grid; gap: 24px; padding-top: 24px; border-top: 1px solid var(--sea-line); }
+.reason + .reason { margin-top: 64px; }
+.reason-number { font: 500 var(--fs-s)/1.4 var(--font-head); letter-spacing: .08em; }
+.reason-title { font-size: var(--fs-h); font-weight: 700; margin-block: 8px 16px; }
+.reason-photo img { aspect-ratio: 3 / 2; border-radius: var(--radius); }
+.reason-count { aspect-ratio: 3 / 2; display: flex; align-items: center; justify-content: center; gap: 8%; background: var(--sea); color: var(--mist); border-radius: var(--radius); font-family: var(--font-head); line-height: 1; }
+.reason-count span { display: flex; align-items: baseline; gap: 8px; font-size: var(--fs-s); }
+.reason-count b { font-weight: 500; font-size: clamp(80px, 25vw, 168px); letter-spacing: -.02em; }
+@media (min-width: 768px) {
+  .reason { grid-template-columns: 5fr 7fr; gap: 40px; padding-top: 40px; }
+  .reason + .reason { margin-top: 96px; }
+  .reason:nth-of-type(even) { grid-template-columns: 7fr 5fr; }
+  .reason:nth-of-type(even) .reason-text { order: 2; }
+  .reason-count b { font-size: clamp(96px, 13vw, 168px); }
+}
+
+/* ---------- 宿の紹介 ---------- */
+.stay { padding-top: 0; }
+.stay-wide img { height: 72svh; min-height: 400px; max-height: 760px; object-position: 33% 60%; }
+.stay-body { display: grid; gap: 40px; padding-top: 64px; }
+.stay-copy p + p { margin-top: 16px; }
+.stay-copy .section-title { margin-bottom: 24px; }
+.stay-photo { position: relative; padding-left: 48px; }
+.stay-photo img { aspect-ratio: 3 / 4; border-radius: var(--radius); }
+.stay-address { position: absolute; left: 0; top: 0; writing-mode: vertical-rl; font: 500 16px/1.5 var(--font-head); letter-spacing: .24em; color: var(--mist-dim); }
+.photo-note { font-size: var(--fs-note); color: var(--mist-dim); margin-top: 8px; }
+@media (min-width: 768px) {
+  .stay-body { grid-template-columns: 7fr 5fr; gap: 64px; padding-top: 0; }
+  .stay-copy { padding-top: 96px; }
+  .stay-photo { margin-top: 96px; }
+  .stay-wide img { object-position: 50% 82%; }
+}
+
+/* ---------- 宿泊案内 ---------- */
+.guide-list { border-top: 1px solid var(--sea-line); }
+.guide-row { display: grid; grid-template-columns: 96px 1fr; align-items: baseline; gap: 16px; padding-block: 24px; border-bottom: 1px solid var(--sea-line); }
+.guide-row dd { font: 500 var(--fs-h)/1.4 var(--font-head); letter-spacing: .06em; }
+.guide-note { margin-top: 24px; }
+.guide-source { margin-top: 8px; font-size: var(--fs-note); color: var(--sea-soft); }
+@media (min-width: 1024px) {
+  .guide-layout { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; }
+  .guide-row { grid-template-columns: 160px 1fr; }
+}
+
+/* ---------- アクセス ---------- */
+.access-layout { display: grid; gap: 40px; }
+.access-list dt { font-size: var(--fs-note); letter-spacing: .08em; color: var(--mist-dim); }
+.access-list dd { margin-bottom: 24px; }
+.access-list .tel-link[href^="tel:"] { font: 500 var(--fs-s)/1.4 var(--font-head); letter-spacing: .06em; }
+.map { display: block; width: 100%; height: 400px; border: 0; border-radius: var(--radius); background: var(--sea-soft); }
+@media (min-width: 1024px) { .access-layout { grid-template-columns: 4fr 8fr; gap: 64px; } .map { height: 480px; } }
+
+/* ---------- よくある質問 ---------- */
+.faq-list { border-top: 1px solid var(--sea-line); }
+.faq-item { border-bottom: 1px solid var(--sea-line); }
+.faq-question { font-size: var(--fs-s); }
+.faq-toggle { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 80px; padding: 16px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: .04em; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 1px; background: currentColor; transition: transform .3s; }
+.js .faq-toggle[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-answer { display: grid; grid-template-rows: 1fr; transition: grid-template-rows .3s ease, visibility .3s; }
+.faq-answer > div { overflow: hidden; }
+.faq-answer p { max-width: 40em; padding: 0 32px 24px 0; }
+.js .faq-item.is-closed .faq-answer { grid-template-rows: 0fr; visibility: hidden; }
+@media (min-width: 1024px) { .faq-layout { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; } }
+
+/* ---------- 最終CTA ---------- */
+.final { position: relative; overflow: hidden; padding-block: 120px; background: var(--sea-deep); color: #fff; }
+.final-photo { position: absolute; inset: 0; }
+.final-photo img { height: 100%; object-position: 72% 50%; }
+.final-photo::after { content: ""; position: absolute; inset: 0; background: rgba(12,35,45,.64); }
+.final-inner { position: relative; }
+.final .section-label { color: var(--mist); }
+.final-title { font-size: var(--fs-xl); font-weight: 500; }
+.final-lead { margin: 24px 0 40px; }
+@media (max-width: 767px) { .final-title { font-size: 34px; } }
+@media (min-width: 768px) { .final { padding-block: 200px; } .final .call-button { width: 440px; min-height: 96px; font-size: 20px; } }
+
+/* ---------- フッター ---------- */
+.site-footer { background: var(--sea-deep); color: var(--mist); padding-block: 64px 40px; }
+.footer-name { font: 700 var(--fs-s)/1.4 var(--font-head); letter-spacing: .12em; margin-bottom: 16px; }
+.footer-about { margin-top: 16px; }
+.footer-maker { margin-top: 40px; padding-top: 16px; border-top: 1px solid rgba(238,243,243,.2); font-size: var(--fs-note); color: var(--mist-dim); overflow-wrap: anywhere; }
+
+/* ---------- 固定バー（スマホのみ） ---------- */
+.call-bar { position: fixed; inset: auto 0 0; z-index: 10; background: var(--float); padding-bottom: env(safe-area-inset-bottom); transform: translateY(100%); visibility: hidden; transition: transform .3s ease, visibility .3s; }
+.call-bar.is-visible { transform: none; visibility: visible; }
+.call-bar a { display: flex; align-items: center; justify-content: center; height: var(--bar); color: #fff; font-weight: 700; letter-spacing: .12em; text-decoration: none; }
+.call-bar a:focus-visible { outline-offset: -6px; }
+@media (min-width: 768px) { .call-bar { display: none; } body { padding-bottom: 0; } }
+
+/* ---------- フェードイン ---------- */
+.js .reveal { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0s); }
+.js .reveal.is-shown { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .reveal { opacity: 1; transform: none; }
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<div class="cover" id="cover">
+  <!-- ファーストビューの写真 -->
+  <picture class="cover-photo">
+    <source media="(max-width: 767px)" srcset="https://images.unsplash.com/photo-1776041260995-90dee9ca080d?rect=1050,0,1800,3376&amp;q=70&amp;w=800&amp;h=1500&amp;auto=format&amp;fit=crop">
+    <img src="https://images.unsplash.com/photo-1776041260995-90dee9ca080d?q=75&amp;w=1920&amp;auto=format&amp;fit=crop" width="1920" height="1080" loading="eager" fetchpriority="high" alt="雲を映す静かな入り江と、岸に係留された漁船、瓦屋根の家並み" onerror="this.onerror=null;var s=this.parentNode.querySelector('source');if(s)s.remove();this.src='https://images.unsplash.com/photo-1601699006891-c27e05b161c9?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+  </picture>
+
+  <!-- ヘッダー -->
+  <header class="site-header">
+    <span class="site-logo">民宿つばめや</span>
+    <a class="header-call" href="tel:08017098930">電話する</a>
+  </header>
+
+  <!-- ファーストビュー -->
+  <section class="cover-body" aria-labelledby="cover-name">
+    <p class="cover-catch"><span>平戸の朝が揚がる、</span><span>漁師の宿。</span></p>
+    <div class="cover-text">
+      <h1 class="cover-name" id="cover-name">民宿つばめや</h1>
+      <p class="cover-sub"><span class="phrase">長崎県平戸市津吉町。</span><span class="phrase">地元の漁師が営み、</span><br><span class="phrase">朝水揚げした海鮮料理が</span><span class="phrase">自慢の民宿です。</span></p>
+      <a class="call-button" href="tel:08017098930">電話で予約・問い合わせる<span class="call-number">080-1709-8930</span></a>
+    </div>
+  </section>
+</div>
+
+<main>
+  <!-- 選ばれる理由 -->
+  <section class="section" aria-labelledby="reason-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label" lang="en">REASON</p>
+        <h2 class="section-title" id="reason-title"><span class="phrase">泊まる理由は、</span><span class="phrase">海から揚がる。</span></h2>
+      </div>
+
+      <article class="reason">
+        <div class="reason-text reveal">
+          <p class="reason-number">01</p>
+          <h3 class="reason-title"><span class="phrase">営むのは、</span><span class="phrase">平戸の漁師。</span></h3>
+          <p>民宿つばめやは、地元の漁師が営む宿です。海を仕事場にする人のもとで、平戸の夜を過ごせます。</p>
+        </div>
+        <figure class="reason-photo reveal">
+          <img src="https://images.unsplash.com/photo-1544883549-3ceee3fbfb58?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1544883549-3ceee3fbfb58?q=70&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1544883549-3ceee3fbfb58?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 620px, 100vw" width="1200" height="800" loading="lazy" alt="海を背に積み上げられた漁網と、赤や白の浮き" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1603969560589-9dfb1cb6eb07?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </figure>
+      </article>
+
+      <article class="reason">
+        <div class="reason-text reveal">
+          <p class="reason-number">02</p>
+          <h3 class="reason-title"><span class="phrase">朝の水揚げが、</span><span class="phrase">料理になる。</span></h3>
+          <p>自慢は、朝水揚げした新鮮な海鮮料理です。その朝の海の幸を、泊まった宿で味わえます。</p>
+        </div>
+        <figure class="reason-photo reveal">
+          <img src="https://images.unsplash.com/photo-1735053671690-97833aac117a?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1735053671690-97833aac117a?q=70&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1735053671690-97833aac117a?q=75&amp;w=1200&amp;h=800&amp;auto=format&amp;fit=crop 1200w" sizes="(min-width: 768px) 620px, 100vw" width="1200" height="800" loading="lazy" alt="水揚げ後の箱に並ぶ、青く光る新鮮な魚" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1592625072060-3fbc6f16b734?q=80&amp;w=1200&amp;auto=format&amp;fit=crop'">
+        </figure>
+      </article>
+
+      <article class="reason">
+        <div class="reason-text reveal">
+          <p class="reason-number">03</p>
+          <h3 class="reason-title"><span class="phrase">家族でも、</span><span class="phrase">仲間とでも。</span></h3>
+          <p>客室は3室、定員は12名です。家族旅行にも、グループの旅にもお使いいただけます。</p>
+        </div>
+        <div class="reason-count reveal" aria-hidden="true">
+          <span><b>3</b>室</span><span><b>12</b>名</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 宿の紹介 -->
+  <section class="section section-dark stay" aria-labelledby="stay-title">
+    <figure class="stay-wide">
+      <img src="https://images.unsplash.com/photo-1777464906981-d40f4b640e6a?q=75&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1777464906981-d40f4b640e6a?q=70&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1777464906981-d40f4b640e6a?q=75&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 200vw" width="1600" height="1067" loading="lazy" alt="沖を望む防波堤の内側に着けられた、白い小型の漁船" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1616081784120-fd078155ce66?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </figure>
+    <div class="container stay-body">
+      <div class="stay-copy reveal">
+        <p class="section-label" lang="en">STAY</p>
+        <h2 class="section-title" id="stay-title"><span class="phrase">海の仕事の</span><span class="phrase">そばで、眠る。</span></h2>
+        <p>平戸市津吉町にある、漁師の宿です。大きな旅館ではなく、3室の民宿です。</p>
+        <p>海で働く人が営む宿に、一晩泊まる。平戸の旅に、そんな夜を。</p>
+      </div>
+      <figure class="stay-photo reveal">
+        <span class="stay-address" aria-hidden="true">長崎県平戸市津吉町</span>
+        <img src="https://images.unsplash.com/photo-1784665831005-3d9b1eb8c983?q=70&amp;w=800&amp;h=1067&amp;auto=format&amp;fit=crop" width="800" height="1067" loading="lazy" alt="青空の下に積まれた緑の漁網と、輪に束ねた太いロープ" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1786640884697-15183750a709?q=80&amp;w=800&amp;auto=format&amp;fit=crop'">
+        <figcaption class="photo-note">このページの写真はイメージです。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section" aria-labelledby="guide-title">
+    <div class="container guide-layout">
+      <div class="section-head reveal">
+        <p class="section-label" lang="en">GUIDE</p>
+        <h2 class="section-title" id="guide-title"><span class="phrase">3室だから、</span><span class="phrase">まず電話で。</span></h2>
+      </div>
+      <div class="reveal">
+        <dl class="guide-list">
+          <div class="guide-row"><dt>客室</dt><dd>3室</dd></div>
+          <div class="guide-row"><dt>定員</dt><dd>12名</dd></div>
+          <div class="guide-row"><dt>宿泊料金</dt><dd>8,000円〜</dd></div>
+        </dl>
+        <p class="guide-note">空室や料金の詳細は、電話でお尋ねください。<br><a class="tel-link" href="tel:08017098930">080-1709-8930</a></p>
+        <p class="guide-source">室数・定員・料金は、平戸市公式の宿泊施設一覧（令和6年3月改正）の掲載値です。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section section-dark" aria-labelledby="access-title">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="section-label" lang="en">ACCESS</p>
+        <h2 class="section-title" id="access-title"><span class="phrase">めざす先は、</span><span class="phrase">平戸市津吉町。</span></h2>
+      </div>
+      <div class="access-layout">
+        <dl class="access-list reveal">
+          <dt>所在地</dt>
+          <dd><span class="phrase">長崎県平戸市</span><span class="phrase">津吉町1105-1</span><br><a class="tel-link" href="https://maps.google.com/maps?q=%E9%95%B7%E5%B4%8E%E7%9C%8C%E5%B9%B3%E6%88%B8%E5%B8%82%E6%B4%A5%E5%90%89%E7%94%BA1105-1" target="_blank" rel="noopener">Googleマップで開く</a></dd>
+          <dt>電話番号</dt>
+          <dd><a class="tel-link" href="tel:08017098930">080-1709-8930</a></dd>
+        </dl>
+        <iframe class="map reveal" src="https://maps.google.com/maps?q=%E9%95%B7%E5%B4%8E%E7%9C%8C%E5%B9%B3%E6%88%B8%E5%B8%82%E6%B4%A5%E5%90%89%E7%94%BA1105-1&amp;output=embed" title="民宿つばめや（長崎県平戸市津吉町1105-1）の地図" loading="lazy" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section" aria-labelledby="faq-title">
+    <div class="container faq-layout">
+      <div class="section-head reveal">
+        <p class="section-label" lang="en">FAQ</p>
+        <h2 class="section-title" id="faq-title"><span class="phrase">電話の前に、</span><span class="phrase">気になる3つ。</span></h2>
+      </div>
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-1">予約はどうすればよいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-1"><div><p>電話で直接ご予約ください。空室の確認とご相談が、一度の電話で済みます。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-2">何名まで泊まれますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-2"><div><p>12名までです。3室を合わせた宿の定員が12名のためです。</p></div></div>
+        </div>
+        <div class="faq-item">
+          <h3 class="faq-question"><button class="faq-toggle" type="button" aria-expanded="true" aria-controls="faq-3">料理はどんなものですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+          <div class="faq-answer" id="faq-3"><div><p>朝水揚げした新鮮な海鮮料理です。地元の漁師が営む宿ならではの自慢です。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最終CTA -->
+  <section class="final" aria-labelledby="final-title">
+    <div class="final-photo">
+      <img src="https://images.unsplash.com/photo-1767529518624-aee1c831c331?q=75&amp;w=1600&amp;auto=format&amp;fit=crop" srcset="https://images.unsplash.com/photo-1767529518624-aee1c831c331?q=70&amp;w=800&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1767529518624-aee1c831c331?q=75&amp;w=1600&amp;auto=format&amp;fit=crop 1600w" sizes="(min-width: 768px) 100vw, 200vw" width="1600" height="1065" loading="lazy" alt="山並みを背に、凪いだ海に浮かぶ2艘の小舟" onerror="this.onerror=null;this.removeAttribute('srcset');this.src='https://images.unsplash.com/photo-1616081784061-ca2b93d97c41?q=80&amp;w=1600&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container final-inner reveal">
+      <p class="section-label" lang="en">RESERVATION</p>
+      <h2 class="final-title" id="final-title"><span class="phrase">平戸の朝が揚がる、</span><br><span class="phrase">漁師の宿。</span></h2>
+      <p class="final-lead">泊まりたい日と人数を、電話でお聞かせください。</p>
+      <a class="call-button" href="tel:08017098930">電話で予約・問い合わせる<span class="call-number">080-1709-8930</span></a>
+    </div>
+  </section>
+</main>
+
+<!-- フッター -->
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-name">民宿つばめや</p>
+    <p>長崎県平戸市津吉町1105-1</p>
+    <p><a class="tel-link" href="tel:08017098930">080-1709-8930</a></p>
+    <p class="footer-about">このサイトは民宿つばめやの紹介ページです。</p>
+    <p class="footer-maker">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- スマホ用の固定バー -->
+<div class="call-bar" id="call-bar"><a href="tel:08017098930">電話する</a></div>
+
+<script>
+(function () {
+  // よくある質問の開閉
+  document.querySelectorAll('.faq-toggle').forEach(function (button) {
+    var item = button.closest('.faq-item');
+    function set(open) {
+      button.setAttribute('aria-expanded', String(open));
+      item.classList.toggle('is-closed', !open);
+    }
+    set(false);
+    button.addEventListener('click', function () {
+      set(button.getAttribute('aria-expanded') !== 'true');
+    });
+  });
+
+  var bar = document.getElementById('call-bar');
+  var reveals = document.querySelectorAll('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    reveals.forEach(function (el) { el.classList.add('is-shown'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+
+  // 固定バーはファーストビューを過ぎてから表示
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[entries.length - 1].isIntersecting);
+  }).observe(document.getElementById('cover'));
+
+  // スクロールに合わせたフェードイン（同時に入る要素は0.1秒ずつずらす）
+  var observer = new IntersectionObserver(function (entries) {
+    entries.filter(function (e) { return e.isIntersecting; }).forEach(function (e, i) {
+      e.target.style.setProperty('--delay', i * 0.1 + 's');
+      e.target.classList.add('is-shown');
+      observer.unobserve(e.target);
+    });
+  }, { rootMargin: '0px 0px -8% 0px' });
+  reveals.forEach(function (el) { observer.observe(el); });
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
